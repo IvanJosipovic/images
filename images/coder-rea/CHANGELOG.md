@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.25](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.24...coder-rea-v0.4.25) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @opencode/cli to v2.4.3 ([#244](https://github.com/IvanJosipovic/images/issues/244)) ([4a8d7c4](https://github.com/IvanJosipovic/images/commit/4a8d7c4acd68430c0cdb286fbb0ce18ab19d13e0))
+* **deps:** update dependency blacktop/ipsw to v3.1.754 ([#243](https://github.com/IvanJosipovic/images/issues/243)) ([535e823](https://github.com/IvanJosipovic/images/commit/535e8232c26afd703a605a96f23cfbc43ea47e33))
+
 ## [0.4.24](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.23...coder-rea-v0.4.24) (2026-11-28)
 
 
