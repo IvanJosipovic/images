@@ -1,4 +1,4 @@
-FROM codercom/enterprise-base:ubuntu@sha256:971a37d750c38784b6d66491d32fb791b30be21dbb4e01b728f5a2f980249572
+FROM codercom/enterprise-base:ubuntu@sha256:f839eab9806bc83b5563c54f55d422f661dc0a6b39f679a0ffd5d842f594ce3a
 
 USER root
 
