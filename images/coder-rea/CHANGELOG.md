@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.27](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.26...coder-rea-v0.4.27) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency blacktop/ipsw to v3.1.756 ([#249](https://github.com/IvanJosipovic/images/issues/249)) ([fdc1b93](https://github.com/IvanJosipovic/images/commit/fdc1b93735ae503361bc63b679c877f4e8aaf0d3))
+
 ## [0.4.26](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.25...coder-rea-v0.4.26) (2026-11-30)
 
 
