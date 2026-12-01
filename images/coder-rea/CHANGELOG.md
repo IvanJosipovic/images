@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.30](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.29...coder-rea-v0.4.30) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.118 ([#257](https://github.com/IvanJosipovic/images/issues/257)) ([74dca63](https://github.com/IvanJosipovic/images/commit/74dca63eff441baad4d8e1b2243f764e4ed05080))
+* **deps:** update dependency blacktop/ipsw to v3.1.758 ([#258](https://github.com/IvanJosipovic/images/issues/258)) ([2867990](https://github.com/IvanJosipovic/images/commit/2867990a72d0319c31eff454abf69cf3ea1b2825))
+
 ## [0.4.29](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.28...coder-rea-v0.4.29) (2026-12-01)
 
 
