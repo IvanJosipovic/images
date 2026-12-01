@@ -114,7 +114,7 @@ ARG CODEX_CLI_VERSION=0.172.0
 ARG COPILOT_CLI_VERSION=1.0.117
 
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
-ARG CLAUDE_CLI_VERSION=2.1.332
+ARG CLAUDE_CLI_VERSION=2.1.333
 
 RUN npm install --global "npm@${NPM_VERSION}" && \
     npm install --global \
