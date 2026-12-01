@@ -32,7 +32,7 @@ RUN mkdir -p /usr/share/keyrings && \
     curl -fsSL https://deb.nodesource.com/setup_24.x | bash -
 
 # renovate: datasource=node-version depName=node
-ARG NODE_VERSION=24.23.0
+ARG NODE_VERSION=26.14.0
 
 # renovate: datasource=npm depName=yarn
 ARG YARN_VERSION=1.22.22
