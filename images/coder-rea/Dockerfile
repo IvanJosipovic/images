@@ -86,7 +86,7 @@ ARG REA_AGENTS_VERSION=6.10.1
 ARG OPENCODE_VERSION=2.4.3
 
 # renovate: datasource=npm depName=@openai/codex
-ARG CODEX_CLI_VERSION=0.172.0
+ARG CODEX_CLI_VERSION=0.173.0
 
 # renovate: datasource=npm depName=@github/copilot
 ARG COPILOT_CLI_VERSION=1.0.118
