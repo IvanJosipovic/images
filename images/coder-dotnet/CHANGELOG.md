@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.28](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.27...coder-dotnet-v0.8.28) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @openai/codex to v0.173.0 ([#263](https://github.com/IvanJosipovic/images/issues/263)) ([bff1918](https://github.com/IvanJosipovic/images/commit/bff191849d9118629eb8179a943d05fe8d7ea382))
+
 ## [0.8.27](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.26...coder-dotnet-v0.8.27) (2026-12-02)
 
 
