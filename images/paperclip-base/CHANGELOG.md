@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.20](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.19...paperclip-base-v0.4.20) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @openai/codex to v0.173.0 ([#263](https://github.com/IvanJosipovic/images/issues/263)) ([bff1918](https://github.com/IvanJosipovic/images/commit/bff191849d9118629eb8179a943d05fe8d7ea382))
+
 ## [0.4.19](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.18...paperclip-base-v0.4.19) (2026-12-02)
 
 
