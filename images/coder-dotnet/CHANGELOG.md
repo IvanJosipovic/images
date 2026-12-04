@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.34](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.33...coder-dotnet-v0.8.34) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.337 ([#278](https://github.com/IvanJosipovic/images/issues/278)) ([6fb27e1](https://github.com/IvanJosipovic/images/commit/6fb27e1a30702bc0dd664725f7a8e8ab74c7388f))
+
 ## [0.8.33](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.32...coder-dotnet-v0.8.33) (2026-12-04)
 
 
