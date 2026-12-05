@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.35](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.34...coder-dotnet-v0.8.35) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.121 ([#279](https://github.com/IvanJosipovic/images/issues/279)) ([e5cdb6f](https://github.com/IvanJosipovic/images/commit/e5cdb6ff8fd390709a587802aac9e9c51cc9fb65))
+* **deps:** update dependency @opencode/cli to v2.4.5 ([#281](https://github.com/IvanJosipovic/images/issues/281)) ([bf1c668](https://github.com/IvanJosipovic/images/commit/bf1c668e886f2399d4e99c2d2bfa4dfa6e203a2d))
+
 ## [0.8.34](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.33...coder-dotnet-v0.8.34) (2026-12-04)
 
 
