@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.36](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.35...coder-dotnet-v0.8.36) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update codercom/enterprise-base:ubuntu docker digest to afbd1a8 ([#283](https://github.com/IvanJosipovic/images/issues/283)) ([a42f79f](https://github.com/IvanJosipovic/images/commit/a42f79f9df7c0d4ee3c41a632498641d15471f43))
+
 ## [0.8.35](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.34...coder-dotnet-v0.8.35) (2026-12-05)
 
 
