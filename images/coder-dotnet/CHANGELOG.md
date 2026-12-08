@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.38](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.37...coder-dotnet-v0.8.38) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @opencode/cli to v2.4.6 ([#290](https://github.com/IvanJosipovic/images/issues/290)) ([b70bd19](https://github.com/IvanJosipovic/images/commit/b70bd195874678e458f1bd697833465b530aeae3))
+* **deps:** update dependency microsoft/apm to v0.40.0 ([#292](https://github.com/IvanJosipovic/images/issues/292)) ([7053689](https://github.com/IvanJosipovic/images/commit/7053689ac1349f039ee18f46c53937545bb9c00e))
+
 ## [0.8.37](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.36...coder-dotnet-v0.8.37) (2026-12-07)
 
 
