@@ -111,7 +111,7 @@ ARG OPENCODE_VERSION=2.4.6
 ARG CODEX_CLI_VERSION=0.174.0
 
 # renovate: datasource=npm depName=@github/copilot
-ARG COPILOT_CLI_VERSION=1.0.122
+ARG COPILOT_CLI_VERSION=1.0.123
 
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
 ARG CLAUDE_CLI_VERSION=2.1.337
