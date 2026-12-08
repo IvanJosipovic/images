@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.29](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.28...paperclip-base-v0.4.29) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @opencode/cli to v2.4.6 ([#290](https://github.com/IvanJosipovic/images/issues/290)) ([b70bd19](https://github.com/IvanJosipovic/images/commit/b70bd195874678e458f1bd697833465b530aeae3))
+
 ## [0.4.28](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.27...paperclip-base-v0.4.28) (2026-12-07)
 
 
