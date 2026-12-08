@@ -105,7 +105,7 @@ RUN set -eux; \
 ARG NPM_VERSION=12.2.3
 
 # renovate: datasource=npm depName=@opencode/cli
-ARG OPENCODE_VERSION=2.4.5
+ARG OPENCODE_VERSION=2.4.6
 
 # renovate: datasource=npm depName=@openai/codex
 ARG CODEX_CLI_VERSION=0.174.0
