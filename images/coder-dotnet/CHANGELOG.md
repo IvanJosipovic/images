@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.40](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.39...coder-dotnet-v0.8.40) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @opencode/cli to v2.5.0 ([#300](https://github.com/IvanJosipovic/images/issues/300)) ([7a0fb24](https://github.com/IvanJosipovic/images/commit/7a0fb2407bf7be6dea6454dafd62344e877734aa))
+* **deps:** update dependency dotnet-sdk to v11.0.101 ([#299](https://github.com/IvanJosipovic/images/issues/299)) ([8d4a17a](https://github.com/IvanJosipovic/images/commit/8d4a17aab96e7e7113293415d79c3926f5bba083))
+
 ## [0.8.39](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.38...coder-dotnet-v0.8.39) (2026-12-09)
 
 
