@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.40](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.39...coder-rea-v0.4.40) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.123 ([#294](https://github.com/IvanJosipovic/images/issues/294)) ([0dfc960](https://github.com/IvanJosipovic/images/commit/0dfc960695f95504f1d8567f9af829a0ac3a024e))
+* **deps:** update dependency @openai/codex to v0.175.0 ([#297](https://github.com/IvanJosipovic/images/issues/297)) ([7204b01](https://github.com/IvanJosipovic/images/commit/7204b013e4d418eacc2becab8bca9192a5ca6223))
+
 ## [0.4.39](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.38...coder-rea-v0.4.39) (2026-12-08)
 
 

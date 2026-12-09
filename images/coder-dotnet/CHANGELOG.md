@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.8.39](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.38...coder-dotnet-v0.8.39) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.123 ([#294](https://github.com/IvanJosipovic/images/issues/294)) ([0dfc960](https://github.com/IvanJosipovic/images/commit/0dfc960695f95504f1d8567f9af829a0ac3a024e))
+* **deps:** update dependency @openai/codex to v0.175.0 ([#297](https://github.com/IvanJosipovic/images/issues/297)) ([7204b01](https://github.com/IvanJosipovic/images/commit/7204b013e4d418eacc2becab8bca9192a5ca6223))
+* **deps:** update dependency powershell/powershell to v7.7.1 ([#295](https://github.com/IvanJosipovic/images/issues/295)) ([941db78](https://github.com/IvanJosipovic/images/commit/941db78a6e4b75df60444523085a14e21004d517))
+
 ## [0.8.38](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.37...coder-dotnet-v0.8.38) (2026-12-08)
 
 
