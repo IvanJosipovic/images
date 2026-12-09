@@ -83,7 +83,7 @@ ARG NPM_VERSION=12.2.3
 ARG REA_AGENTS_VERSION=6.10.1
 
 # renovate: datasource=npm depName=@opencode/cli
-ARG OPENCODE_VERSION=2.5.0
+ARG OPENCODE_VERSION=2.5.1
 
 # renovate: datasource=npm depName=@openai/codex
 ARG CODEX_CLI_VERSION=0.175.0
