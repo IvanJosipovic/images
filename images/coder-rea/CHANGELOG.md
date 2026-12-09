@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.43](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.42...coder-rea-v0.4.43) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update node.js to v24.24.0 ([#301](https://github.com/IvanJosipovic/images/issues/301)) ([b73148d](https://github.com/IvanJosipovic/images/commit/b73148dbc8a0e319d05554a23627194d81203642))
+
 ## [0.4.42](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.41...coder-rea-v0.4.42) (2026-12-09)
 
 
