@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.42](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.41...coder-dotnet-v0.8.42) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update node.js to v24.24.0 ([#301](https://github.com/IvanJosipovic/images/issues/301)) ([b73148d](https://github.com/IvanJosipovic/images/commit/b73148dbc8a0e319d05554a23627194d81203642))
+
 ## [0.8.41](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.40...coder-dotnet-v0.8.41) (2026-12-09)
 
 
