@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.43](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.42...coder-dotnet-v0.8.43) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.124 ([#303](https://github.com/IvanJosipovic/images/issues/303)) ([28547c3](https://github.com/IvanJosipovic/images/commit/28547c371161473fd7c8913bb599382b69e4aba0))
+
 ## [0.8.42](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.41...coder-dotnet-v0.8.42) (2026-12-09)
 
 
