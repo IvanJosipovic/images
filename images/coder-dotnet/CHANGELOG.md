@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.48](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.47...coder-dotnet-v0.8.48) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency microsoft/apm to v0.40.2 ([#321](https://github.com/IvanJosipovic/images/issues/321)) ([fcb4ac9](https://github.com/IvanJosipovic/images/commit/fcb4ac9137d5a599516afd185617fe6972a1984e))
+
 ## [0.8.47](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.46...coder-dotnet-v0.8.47) (2026-12-13)
 
 
