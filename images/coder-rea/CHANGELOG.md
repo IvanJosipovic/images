@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.51](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.50...coder-rea-v0.4.51) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.127 ([#332](https://github.com/IvanJosipovic/images/issues/332)) ([541bbfa](https://github.com/IvanJosipovic/images/commit/541bbfafd89dd9868c08c3d826d1d339d64d665f))
+
 ## [0.4.50](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.49...coder-rea-v0.4.50) (2026-12-15)
 
 
