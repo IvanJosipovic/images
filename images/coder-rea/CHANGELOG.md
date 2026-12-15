@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.50](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.49...coder-rea-v0.4.50) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.126 ([#326](https://github.com/IvanJosipovic/images/issues/326)) ([d1c2110](https://github.com/IvanJosipovic/images/commit/d1c2110383697417a3253b7365317103c910c869))
+* **deps:** update dependency 1013503897/jadx-headless-mcp to v0.8.1 ([#330](https://github.com/IvanJosipovic/images/issues/330)) ([2f3398a](https://github.com/IvanJosipovic/images/commit/2f3398ada7aa990f601dae14d49d39f1ad9e6c83))
+* **deps:** update dependency blacktop/ipsw to v3.1.762 ([#327](https://github.com/IvanJosipovic/images/issues/327)) ([30924c9](https://github.com/IvanJosipovic/images/commit/30924c95fc89959ce02ec6113a46864ea7e23b7b))
+
 ## [0.4.49](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.48...coder-rea-v0.4.49) (2026-12-14)
 
 
