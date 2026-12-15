@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/IvanJosipovic/images/compare/paperclip-k8s-v0.2.3...paperclip-k8s-v0.2.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/paperclipai/paperclip docker tag to v2026.1214.0 ([#331](https://github.com/IvanJosipovic/images/issues/331)) ([d04836f](https://github.com/IvanJosipovic/images/commit/d04836f089082857a0a90ddad73288c2f0225d84))
+
 ## [0.2.3](https://github.com/IvanJosipovic/images/compare/paperclip-k8s-v0.2.2...paperclip-k8s-v0.2.3) (2026-12-08)
 
 

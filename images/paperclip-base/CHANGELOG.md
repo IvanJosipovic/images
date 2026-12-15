@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.38](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.37...paperclip-base-v0.4.38) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.347 ([#325](https://github.com/IvanJosipovic/images/issues/325)) ([4908bd2](https://github.com/IvanJosipovic/images/commit/4908bd2083650215a3ac5f11dddd1b6180738318))
+* **deps:** update dependency @github/copilot to v1.0.126 ([#326](https://github.com/IvanJosipovic/images/issues/326)) ([d1c2110](https://github.com/IvanJosipovic/images/commit/d1c2110383697417a3253b7365317103c910c869))
+
 ## [0.4.37](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.36...paperclip-base-v0.4.37) (2026-12-13)
 
 
