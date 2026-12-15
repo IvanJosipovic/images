@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.39](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.38...paperclip-base-v0.4.39) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.127 ([#332](https://github.com/IvanJosipovic/images/issues/332)) ([541bbfa](https://github.com/IvanJosipovic/images/commit/541bbfafd89dd9868c08c3d826d1d339d64d665f))
+
 ## [0.4.38](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.37...paperclip-base-v0.4.38) (2026-12-15)
 
 

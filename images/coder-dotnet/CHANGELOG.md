@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.51](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.50...coder-dotnet-v0.8.51) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @github/copilot to v1.0.127 ([#332](https://github.com/IvanJosipovic/images/issues/332)) ([541bbfa](https://github.com/IvanJosipovic/images/commit/541bbfafd89dd9868c08c3d826d1d339d64d665f))
+* **deps:** update dependency microsoft/apm to v0.41.0 ([#333](https://github.com/IvanJosipovic/images/issues/333)) ([583376c](https://github.com/IvanJosipovic/images/commit/583376c7db7a42ebe46466e650afd77a97227047))
+
 ## [0.8.50](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.49...coder-dotnet-v0.8.50) (2026-12-15)
 
 
