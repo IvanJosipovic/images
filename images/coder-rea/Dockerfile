@@ -176,7 +176,7 @@ ARG IPSW_VERSION=3.1.762
 ARG JADX_CLI_VERSION=1.5.7
 
 # renovate: datasource=github-releases depName=1013503897/jadx-headless-mcp
-ARG JADX_VERSION=0.8.0
+ARG JADX_VERSION=0.8.1
 
 RUN --mount=type=secret,id=github_token,required=false \
     set -eux; \
