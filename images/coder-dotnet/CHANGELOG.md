@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.8.52](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.51...coder-dotnet-v0.8.52) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.348 ([#335](https://github.com/IvanJosipovic/images/issues/335)) ([7879446](https://github.com/IvanJosipovic/images/commit/78794463ae3da13c33825321eac80a8425f7fe77))
+* **deps:** update dependency @openai/codex to v0.178.0 ([#337](https://github.com/IvanJosipovic/images/issues/337)) ([336e4e8](https://github.com/IvanJosipovic/images/commit/336e4e8f6412d4322b5b77554f0197b197a38218))
+* **deps:** update dependency microsoft/apm to v0.42.0 ([#338](https://github.com/IvanJosipovic/images/issues/338)) ([a634264](https://github.com/IvanJosipovic/images/commit/a63426426c90ac82620f16878a802df64ce9c484))
+
 ## [0.8.51](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.50...coder-dotnet-v0.8.51) (2026-12-15)
 
 
