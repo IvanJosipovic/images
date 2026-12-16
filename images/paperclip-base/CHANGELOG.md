@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.40](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.39...paperclip-base-v0.4.40) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.348 ([#335](https://github.com/IvanJosipovic/images/issues/335)) ([7879446](https://github.com/IvanJosipovic/images/commit/78794463ae3da13c33825321eac80a8425f7fe77))
+* **deps:** update dependency @openai/codex to v0.178.0 ([#337](https://github.com/IvanJosipovic/images/issues/337)) ([336e4e8](https://github.com/IvanJosipovic/images/commit/336e4e8f6412d4322b5b77554f0197b197a38218))
+
 ## [0.4.39](https://github.com/IvanJosipovic/images/compare/paperclip-base-v0.4.38...paperclip-base-v0.4.39) (2026-12-15)
 
 
