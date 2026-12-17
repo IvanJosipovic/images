@@ -89,7 +89,7 @@ ARG OPENCODE_VERSION=2.5.1
 ARG CODEX_CLI_VERSION=0.178.0
 
 # renovate: datasource=npm depName=@github/copilot
-ARG COPILOT_CLI_VERSION=1.0.127
+ARG COPILOT_CLI_VERSION=1.0.128
 
 RUN node_version="${NODE_VERSION#v}" && \
     apt-get update && \
