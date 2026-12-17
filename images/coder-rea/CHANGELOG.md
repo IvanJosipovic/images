@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.54](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.53...coder-rea-v0.4.54) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @opencode/cli to v2.6.1 ([#343](https://github.com/IvanJosipovic/images/issues/343)) ([6a4531c](https://github.com/IvanJosipovic/images/commit/6a4531c9e84addbe09c4fa6b11836c1a809c8977))
+* **deps:** update dependency 1013503897/jadx-headless-mcp to v0.9.0 ([#344](https://github.com/IvanJosipovic/images/issues/344)) ([9c95b23](https://github.com/IvanJosipovic/images/commit/9c95b23a4962a57bf181ed4af2410f3b24a08895))
+
 ## [0.4.53](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.52...coder-rea-v0.4.53) (2026-12-17)
 
 
