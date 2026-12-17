@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.53](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.52...coder-dotnet-v0.8.53) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @anthropic-ai/claude-code to v2.1.351 ([#340](https://github.com/IvanJosipovic/images/issues/340)) ([b919e74](https://github.com/IvanJosipovic/images/commit/b919e742d251f246550c43a26d5a93969c19525c))
+* **deps:** update dependency @github/copilot to v1.0.128 ([#341](https://github.com/IvanJosipovic/images/issues/341)) ([0ee6a29](https://github.com/IvanJosipovic/images/commit/0ee6a29f2feaed194b610feed4fa1f8df77704ff))
+
 ## [0.8.52](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.51...coder-dotnet-v0.8.52) (2026-12-16)
 
 
