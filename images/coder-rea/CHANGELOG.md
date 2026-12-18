@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.55](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.54...coder-rea-v0.4.55) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @openai/codex to v0.179.0 ([#348](https://github.com/IvanJosipovic/images/issues/348)) ([c04fa33](https://github.com/IvanJosipovic/images/commit/c04fa333926671e1fe741f68f83e783bc5d69168))
+* **deps:** update dependency @opencode/cli to v2.6.3 ([#347](https://github.com/IvanJosipovic/images/issues/347)) ([13c99a6](https://github.com/IvanJosipovic/images/commit/13c99a66649f77f7eb5f32aa9ec197adfb24ee9e))
+
 ## [0.4.54](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.53...coder-rea-v0.4.54) (2026-12-17)
 
 
