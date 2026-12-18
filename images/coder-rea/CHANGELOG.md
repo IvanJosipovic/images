@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.56](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.55...coder-rea-v0.4.56) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @opencode/cli to v2.6.4 ([#351](https://github.com/IvanJosipovic/images/issues/351)) ([6e1edf4](https://github.com/IvanJosipovic/images/commit/6e1edf491a637e66bca291b1f068de300d5adbae))
+
 ## [0.4.55](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.54...coder-rea-v0.4.55) (2026-12-18)
 
 
