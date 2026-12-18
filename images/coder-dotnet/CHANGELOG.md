@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.56](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.55...coder-dotnet-v0.8.56) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @opencode/cli to v2.6.4 ([#351](https://github.com/IvanJosipovic/images/issues/351)) ([6e1edf4](https://github.com/IvanJosipovic/images/commit/6e1edf491a637e66bca291b1f068de300d5adbae))
+
 ## [0.8.55](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.54...coder-dotnet-v0.8.55) (2026-12-18)
 
 
