@@ -1,6 +1,6 @@
 {
-  "images/coder-dotnet": "0.8.58",
-  "images/coder-rea": "0.4.57",
-  "images/paperclip-base": "0.4.46",
+  "images/coder-dotnet": "0.8.59",
+  "images/coder-rea": "0.4.58",
+  "images/paperclip-base": "0.4.47",
   "images/paperclip-k8s": "0.2.4"
 }
