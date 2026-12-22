@@ -1,4 +1,4 @@
-FROM ghcr.io/paperclipai/paperclip:2026.1214.0
+FROM ghcr.io/paperclipai/paperclip:2026.1221.0
 
 WORKDIR /app
 
