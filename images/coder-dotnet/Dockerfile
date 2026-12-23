@@ -76,7 +76,7 @@ RUN curl -fsSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh &&
 ARG DOTNET_STACK_VERSION=10.0.750501
 
 # renovate: datasource=nuget depName=dotnet-dump
-ARG DOTNET_DUMP_VERSION=10.0.750501
+ARG DOTNET_DUMP_VERSION=11.0.756701
 
 RUN dotnet tool install --tool-path /usr/local/bin \
         --version "$DOTNET_STACK_VERSION" dotnet-stack && \
