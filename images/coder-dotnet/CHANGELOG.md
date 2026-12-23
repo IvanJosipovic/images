@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.8.64](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.63...coder-dotnet-v0.8.64) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update dependency dotnet-dump to v11 ([#367](https://github.com/IvanJosipovic/images/issues/367)) ([8e9c509](https://github.com/IvanJosipovic/images/commit/8e9c509532e69260bb618d64683205f808b98a02))
+* **deps:** update dependency dotnet-stack to v11 ([#368](https://github.com/IvanJosipovic/images/issues/368)) ([13154a2](https://github.com/IvanJosipovic/images/commit/13154a2328df101bde8d7405a83f8896d511d21a))
+
 ## [0.8.63](https://github.com/IvanJosipovic/images/compare/coder-dotnet-v0.8.62...coder-dotnet-v0.8.63) (2026-12-23)
 
 

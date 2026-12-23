@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.62](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.61...coder-rea-v0.4.62) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update dependency rea-agents to v7 ([#247](https://github.com/IvanJosipovic/images/issues/247)) ([16b0ddf](https://github.com/IvanJosipovic/images/commit/16b0ddf09554e0ba1901b0b076174d9d6b3da083))
+
 ## [0.4.61](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.60...coder-rea-v0.4.61) (2026-12-23)
 
 
