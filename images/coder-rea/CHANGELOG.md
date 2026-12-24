@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.63](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.62...coder-rea-v0.4.63) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency rust-lang/rust to v1.101.0 ([#377](https://github.com/IvanJosipovic/images/issues/377)) ([312709f](https://github.com/IvanJosipovic/images/commit/312709fb1acd195d7078230924e4e98a0a5013a8))
+
 ## [0.4.62](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.61...coder-rea-v0.4.62) (2026-12-23)
 
 
