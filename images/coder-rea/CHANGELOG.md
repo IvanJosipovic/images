@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.64](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.63...coder-rea-v0.4.64) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** update codercom/enterprise-base:ubuntu docker digest to 6700aa6 ([#381](https://github.com/IvanJosipovic/images/issues/381)) ([873cde1](https://github.com/IvanJosipovic/images/commit/873cde10c91d24eecab6b2112f2cbf631a48f9dd))
+
 ## [0.4.63](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.62...coder-rea-v0.4.63) (2026-12-24)
 
 
