@@ -164,7 +164,7 @@ RUN python3 -m venv /opt/rea-tools && \
     ln -s /opt/rea-tools/bin/frida-trace /usr/local/bin/frida-trace
 
 # renovate: datasource=github-releases depName=iBotPeaches/Apktool
-ARG APKTOOL_VERSION=3.0.3
+ARG APKTOOL_VERSION=3.1.0
 
 # renovate: datasource=github-releases depName=google/bundletool
 ARG BUNDLETOOL_VERSION=1.18.3
