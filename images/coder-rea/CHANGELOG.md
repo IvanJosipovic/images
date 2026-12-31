@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.66](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.65...coder-rea-v0.4.66) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ibotpeaches/apktool to v3.1.0 ([#386](https://github.com/IvanJosipovic/images/issues/386)) ([9602ce9](https://github.com/IvanJosipovic/images/commit/9602ce908212eececdfa7c9bd5c7d7b1b5b61229))
+
 ## [0.4.65](https://github.com/IvanJosipovic/images/compare/coder-rea-v0.4.64...coder-rea-v0.4.65) (2026-12-29)
 
 
